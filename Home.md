@@ -11,8 +11,8 @@
 
 | アイコン | 利用ケース | 内部の名前 | 設定の名前 |
 | ---- | ---- | ---- | ---- |
-| △に！ | クエストやダンジョンのメッセージ<br>115IDや240IDの開通をログに残します | NOTICE_Dm_! | isShowExc |
-| 巻物 | 防衛戦のメッセージなど<br>防衛戦で取得したアイテムがログに残ります | NOTICE_Dm_scroll | isShowScr |
+| △に！ | クエストやダンジョンのメッセージ<br>115IDや240IDの開通がログに残ります | NOTICE_Dm_! | isShowExc |
+| 巻物 | 防衛戦のメッセージなど<br>防衛戦で取得アイテムがログに残ります | NOTICE_Dm_scroll | isShowScr |
 | 旗 | IDでボスの出現など | NOTICE_Dm_Clear | isShowClr |
 | 宝石 | 特定アイテムの入手 | NOTICE_Dm_GetItem | isShowGet |
 | 頭部 | キャラレベルアップ | NOTICE_Dm_levelup_base | isShowLvl |
