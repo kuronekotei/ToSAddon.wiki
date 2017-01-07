@@ -18,6 +18,9 @@
 | 頭部 | キャラレベルアップ | NOTICE_Dm_levelup_base | isShowLvl |
 | 交差剣 | クラスレベルアップ | NOTICE_Dm_levelup_skill | isShowLvl |
 
+設定が増えてログが多くなっているため、ON/OFFが可能になっています。
+「/addons/tpnpcchat/settings.json」をテキストで編集して、上記表の「設定の名前」項目をfalseにすると表示されなくなります。
+
 
 |名前|説明|
 |---|---|
